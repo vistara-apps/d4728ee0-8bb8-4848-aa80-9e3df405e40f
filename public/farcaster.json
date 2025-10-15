@@ -1,0 +1,17 @@
+{
+  "frame": {
+    "name": "Base Resume AI",
+    "homeUrl": "https://resumebuilder.app/home",
+    "iconUrl": "https://resumebuilder.app/icon.png",
+    "version": "next",
+    "webhookUrl": "https://resumebuilder.app/api/farcaster-webhook",
+    "splashImageUrl": "https://resumebuilder.app/splash.png",
+    "splashBackgroundColor": "#0a1929"
+  },
+  "accountAssociation": {
+    "header": "Connect your Farcaster identity to the Resume Builder Mini App for personalized AI suggestions and on-chain professional networking.",
+    "payload": {
+      "domain": "resumebuilder.app"
+    }
+  }
+}
