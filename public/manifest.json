@@ -1,0 +1,14 @@
+{
+  "name": "Resume Builder Base Mini App",
+  "description": "Resume Builder Base Mini App is a Base Mini App built with Zara.",
+  "image": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=OG",
+  "external_url": "https://d4728ee0-8bb8-4848-aa80-9e3df405e40f.vercel.app",
+  "properties": {
+    "app": {
+      "name": "Resume Builder Base Mini App",
+      "description": "Resume Builder Base Mini App is a Base Mini App built with Zara.",
+      "url": "https://d4728ee0-8bb8-4848-aa80-9e3df405e40f.vercel.app",
+      "icon": "https://0co.to/images/zara-2.png"
+    }
+  }
+}

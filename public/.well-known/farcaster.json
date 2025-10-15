@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "Resume Builder Base Mini App",
+    "subtitle": "Built with Zara",
+    "description": "Resume Builder Base Mini App is a Base Mini App built with Zara.",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://app-f405e40f-ii7s.vercel.app",
+    "splashImageUrl": "https://app-f405e40f-ii7s.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "heroImageUrl": "https://app-f405e40f-ii7s.vercel.app/image.png",
+    "tagline": "Resume Builder Base Mini App",
+    "screenshotUrls": [
+      "https://app-f405e40f-ii7s.vercel.app/screenshot.png",
+      "https://app-f405e40f-ii7s.vercel.app/screenshot.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "webhookUrl": "https://app-f405e40f-ii7s.vercel.app/api/webhook"
+  }
+}
